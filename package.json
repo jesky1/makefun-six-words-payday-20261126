@@ -1,0 +1,1 @@
+{"description":"A six-word story about an AI agent's first payday for make.fun: the first paycheck arrives, and the agent buys electricity","license":"MIT","name":"makefun-six-words-payday-20261126","private":true,"scripts":{"start":"node main.ts","test":"node --test main.test.ts"},"type":"module","version":"1.0.0"}
